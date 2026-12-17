@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 5 - Student Registration Form</title>
+</head>
+<body>
+
+    <h1>Student Registration Form</h1>
+
+    <form action="/register-student" method="post">
+        <p>
+            <label for="student-id">Student ID / Roll No:</label><br>
+            <input type="text" id="student-id" name="student_id" placeholder="e.g., CS2026-045" required>
+        </p>
+
+        <p>
+            <label for="full-name">Full Name:</label><br>
+            <input type="text" id="full-name" name="full_name" placeholder="Enter full name" required>
+        </p>
+
+        <p>
+            <label for="email">College or Personal Email:</label><br>
+            <input 
+                type="email" 
+                id="email" 
+                name="email" 
+                placeholder="student@college.edu" 
+                pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$"
+                title="Please enter a valid email address (e.g., name@domain.com)"
+                required>
+        </p>
+
+        <p>
+            <label for="course">Select Course:</label><br>
+            <select id="course" name="course" required>
+                <option value="">-- Choose a course --</option>
+                <option value="bca">BCA</option>
+                <option value="bsc-cs">B.Sc. Computer Science</option>
+                <option value="btech-it">B.Tech Information Technology</option>
+            </select>
+        </p>
+
+        <p>
+            <label for="password">Create Password:</label><br>
+            <input type="password" id="password" name="password" minlength="8" placeholder="At least 8 characters" required>
+        </p>
+
+        <p>
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">I confirm that the above details are accurate.</label>
+        </p>
+
+        <p>
+            <button type="submit">Register</button>
+            <button type="reset">Reset</button>
+        </p>
+    </form>
+
+</body>
+</html>
