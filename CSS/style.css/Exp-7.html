@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Experiment 7 - Navigation Menu</title>
+    <style>
+        body {
+            font-family: Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+        /* Block container for header */
+        .navbar {
+            display: block;
+            background-color: #333;
+            overflow: hidden;
+            padding: 10px 20px;
+        }
+        /* Float left for brand logo */
+        .logo {
+            float: left;
+            color: #fff;
+            font-size: 20px;
+            font-weight: bold;
+            padding: 8px 0;
+        }
+        /* Float right for menu links */
+        .nav-links {
+            float: right;
+        }
+        /* Inline-block allows padding and width/height on links */
+        .nav-links a {
+            display: inline-block;
+            color: white;
+            text-decoration: none;
+            padding: 10px 16px;
+            background-color: #444;
+            margin-left: 5px;
+            border-radius: 4px;
+        }
+        .nav-links a:hover {
+            background-color: #04AA6D;
+        }
+        /* Clear ensures content starts below floated elements */
+        .content {
+            clear: both;
+            padding: 20px;
+        }
+        /* Inline element example */
+        .highlight {
+            display: inline;
+            background-color: #ffeb3b;
+            padding: 2px 6px;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="navbar">
+        <div class="logo">MyWebsite</div>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </div>
+
+    <div class="content">
+        <h2>Welcome to the Page</h2>
+        <p>
+            This menu uses <span class="highlight">float</span> for alignment, 
+            <span class="highlight">inline-block</span> for navigation links, 
+            and <span class="highlight">clear</span> to keep this text neatly below the navbar.
+        </p>
+    </div>
+
+</body>
+</html>
