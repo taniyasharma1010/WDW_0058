@@ -3,108 +3,104 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experiment 10 - E-commerce Style Navbar</title>
+    <title>E-commerce Navbar</title>
+
     <style>
+        /* Reset */
         * {
-            box-sizing: border-box;
             margin: 0;
             padding: 0;
+            box-sizing: border-box;
         }
-        body {
-            font-family: Arial, sans-serif;
-        }
+
+        /* Navbar Styling */
         .navbar {
-            background-color: #131921;
-            color: white;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 12px 20px;
-            flex-wrap: wrap;
-        }
-        .brand {
-            font-size: 22px;
-            font-weight: bold;
-            color: #ff9900;
-        }
-        .search-bar {
-            display: flex;
-            flex: 1;
-            max-width: 450px;
-            margin: 0 20px;
-        }
-        .search-bar input {
-            width: 100%;
-            padding: 8px;
-            border: none;
-            border-radius: 4px 0 0 4px;
-        }
-        .search-bar button {
-            padding: 8px 15px;
-            background-color: #ff9900;
-            border: none;
-            border-radius: 0 4px 4px 0;
-            cursor: pointer;
-            font-weight: bold;
-        }
-        .nav-links {
-            display: flex;
-            gap: 20px;
-            list-style: none;
-        }
-        .nav-links a {
+            background-color: #222;
             color: white;
-            text-decoration: none;
-            font-size: 15px;
-        }
-        .nav-links a:hover {
-            color: #ff9900;
+            padding: 15px 20px;
         }
 
-        /* Media query for mobile screens */
+        .logo {
+            font-size: 1.5rem;
+            font-weight: bold;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin: 0 15px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: white;
+            font-size: 1rem;
+        }
+
+        .actions a {
+            margin-left: 15px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        /* Responsive Design */
         @media (max-width: 768px) {
-            .navbar {
-                flex-direction: column;
-                align-items: stretch;
-                gap: 12px;
-            }
-            .brand {
-                text-align: center;
-            }
-            .search-bar {
-                margin: 0;
-                max-width: 100%;
-            }
             .nav-links {
-                flex-direction: column;
-                align-items: center;
-                gap: 10px;
-                padding-top: 8px;
-                border-top: 1px solid #333;
+                display: none;
+            }
+
+            .actions {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (min-width: 769px) and (max-width: 1024px) {
+            .nav-links a {
+                font-size: 0.9rem;
+            }
+        }
+
+        @media (min-width: 1025px) {
+            .nav-links a {
+                font-size: 1rem;
             }
         }
     </style>
 </head>
+
 <body>
 
+    <!-- Navbar -->
     <nav class="navbar">
-        <div class="brand">ShopEasy</div>
-        <div class="search-bar">
-            <input type="text" placeholder="Search for products...">
-            <button>Search</button>
-        </div>
+
+        <div class="logo">ShopEase</div>
+
         <ul class="nav-links">
             <li><a href="#">Home</a></li>
+            <li><a href="#">Products</a></li>
+            <li><a href="#">Categories</a></li>
             <li><a href="#">Deals</a></li>
-            <li><a href="#">Account</a></li>
-            <li><a href="#">Cart (0)</a></li>
+            <li><a href="#">Contact</a></li>
         </ul>
+
+        <div class="actions">
+            <a href="#">Cart 🛒</a>
+            <a href="#">Login</a>
+        </div>
+
     </nav>
 
-    <div style="padding: 20px;">
-        <h2>Resize the browser window</h2>
-        <p>Shrink the screen below 768px to see the navigation bar adapt for mobile devices.</p>
-    </div>
+    <section>
+        <h1>Welcome to ShopEase!</h1>
+        <p>Your one-stop destination for all shopping needs.</p>
+    </section>
 
 </body>
 </html>

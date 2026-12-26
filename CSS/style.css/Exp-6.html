@@ -3,75 +3,34 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experiment 6 - E-commerce Product Page</title>
+    <title>Document</title>
     <style>
-        body {
-            font-family: Arial, sans-serif;
-            background-color: #f4f4f9;
-            margin: 0;
-            padding: 40px;
-        }
-        .product-card {
-            width: 350px;
-            height: auto;
-            margin: 0 auto;
-            padding: 20px;
-            background-color: #ffffff;
-            border: 2px solid #ddd;
-            border-radius: 8px;
+        body{
             text-align: center;
+            border: 5px solid black;
+           padding: 10px; 
         }
-        .product-card img {
-            width: 100%;
-            height: 220px;
-            object-fit: cover;
-            border-bottom: 1px solid #eee;
-            margin-bottom: 15px;
+        h2{
+            text-align: center;
+            background-color: black;
+            color: white;
         }
-        .product-title {
-            font-size: 22px;
-            font-weight: bold;
-            color: #333333;
-            margin: 10px 0;
+        img{
+            width: 200px;
+            height: 200px;
         }
-        .product-description {
-            font-size: 14px;
-            color: #666666;
-            line-height: 1.5;
-            margin-bottom: 15px;
-        }
-        .product-price {
-            font-size: 20px;
-            color: #e63946;
-            font-weight: bold;
-            margin: 10px 0;
-        }
-        .buy-btn {
-            background-color: #1d3557;
-            color: #ffffff;
-            border: none;
-            padding: 12px 25px;
-            font-size: 16px;
-            cursor: pointer;
-            border-radius: 4px;
-            margin-top: 10px;
-        }
-        .buy-btn:hover {
-            background-color: #457b9d;
+        button{
+            color: white;
+            background-color: blue;
         }
     </style>
 </head>
 <body>
-
-    <div class="product-card">
-        <img src="https://via.placeholder.com/350x220" alt="Wireless Headphones">
-        <h2 class="product-title">Wireless Bluetooth Headphones</h2>
-        <p class="product-description">
-            High-quality noise-canceling headphones with 30 hours of battery life and deep bass sound.
-        </p>
-        <p class="product-price">$59.99</p>
-        <button class="buy-btn">Add to Cart</button>
-    </div>
-
+    <h2>Shop Easy</h2>
+    <img src="data:image/webp;base64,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">
+    <h3>Classic Cotton T-Shirt</h3>
+    <p>Soft,Breathable cotton.Available in Multiple Color</p>
+<p>799 <del>1199</del></p>
+<button>Add To Cart</button>
 </body>
 </html>

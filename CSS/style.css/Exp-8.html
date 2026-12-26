@@ -3,94 +3,61 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Experiment 8 - Student Profile Card</title>
+    <title>Document</title>
     <style>
-        body {
-            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            background-color: #eef2f5;
-            margin: 0;
-            height: 100vh;
-            /* Center card vertically and horizontally */
-            display: flex;
-            justify-content: center;
-            align-items: center;
-        }
-        .profile-card {
-            width: 300px;
-            background-color: #ffffff;
-            border-radius: 12px;
-            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
-            padding: 25px;
-            /* Stack items vertically inside card */
-            display: flex;
-            flex-direction: column;
-            align-items: center;
+        body{
+            border: 5px solid black;
             text-align: center;
+            padding: 20px;
         }
-        .profile-card img {
-            width: 100px;
-            height: 100px;
+        .container{
+            display: flex;
+            gap: 100px;
+            justify-content: center;
+        }
+        .name{
+            display: flex;
             border-radius: 50%;
-            object-fit: cover;
-            border: 3px solid #007bff;
-            margin-bottom: 15px;
-        }
-        .student-name {
-            font-size: 20px;
-            font-weight: bold;
-            margin: 5px 0;
-            color: #222;
-        }
-        .student-info {
-            font-size: 14px;
-            color: #666;
-            margin: 3px 0 15px 0;
-        }
-        .stats-row {
-            width: 100%;
-            display: flex;
-            flex-direction: row;
-            justify-content: space-around;
-            border-top: 1px solid #eee;
-            padding-top: 15px;
-        }
-        .stat-box {
-            display: flex;
-            flex-direction: column;
+            background-color: blue;
+            color: white;
+            justify-content: center;
+            width: 60px;
+            height: 60px;
             align-items: center;
+
         }
-        .stat-value {
-            font-weight: bold;
-            color: #007bff;
-            font-size: 16px;
-        }
-        .stat-label {
-            font-size: 12px;
-            color: #777;
+        .cart{
+            display: flex;
+        flex-direction: column;
+        align-items: center;
+        
+
         }
     </style>
 </head>
 <body>
-
-    <div class="profile-card">
-        <img src="https://via.placeholder.com/100" alt="Student Photo">
-        <h2 class="student-name">Aarav Sharma</h2>
-        <p class="student-info">B.Tech Computer Science | Sem 3</p>
-        <div class="stats-row">
-            <div class="stat-box">
-                <span class="stat-value">8.9</span>
-                <span class="stat-label">CGPA</span>
-            </div>
-            <div class="stat-box">
-                <span class="stat-value">92%</span>
-                <span class="stat-label">Attendance</span>
-            </div>
-            <div class="stat-box">
-                <span class="stat-value">5</span>
-                <span class="stat-label">Projects</span>
-            </div>
-        </div>
+   <div class="container">
+    <div class="cart">
+        <div class="name">JK</div>
+        <div>Jeet Kumar</div>
+        <div>B.Tech CSE</div>
+        <div>Roll No 21 CS1007</div>
+        <div>1st Year</div>
     </div>
-
+    <div class="cart">
+        <div class="name">AR</div>
+        <div>Asha Rani</div>
+        <div>B.Tech IT</div>
+        <div>Roll No 21IT1012</div>
+        <div>1st Year</div>
+    </div>
+    <div class="cart">
+        <div class="name">RK</div>
+        <div>Rohit Kumar</div>
+        <div>B.Tech ELCE</div>
+        <div>Roll No 21ELCE1009</div>
+        <div>1st Year</div>
+    </div>
+   </div>
 </body>
 </html>
